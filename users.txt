@@ -1,0 +1,11 @@
+idUser:nombre:password:isAdmin
+01:Sebas:123:false
+01:Sebas:123:false
+02:Sebas:00:false
+01:Sebas:123:false
+07:Lolo:456:false
+000:Marko:789:false
+777:Raquel:123:false
+09:Elle:850:false
+852:Park:222:false
+12E:Peter:5648:false
